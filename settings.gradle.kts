@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Movie Catalog"
 include(":app")
+include(":core:domain")

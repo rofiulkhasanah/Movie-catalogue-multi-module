@@ -23,6 +23,7 @@ youtubePlayer = "13.1.0"
 javaxInject = "1"
 mockk = "1.14.11"
 truth = "1.4.5"
+junitJunit = "4.12"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
