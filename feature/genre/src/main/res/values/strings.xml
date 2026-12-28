@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="genre_title">Genre</string>
+    <string name="genre_empty">Genre belum tersedia</string>
+    <string name="tmdb_logo_description" translatable="false">TMDB</string>
+    <string name="tmdb_notice" translatable="false">This product uses the TMDB API but is not endorsed or certified by TMDB.</string>
+</resources>
