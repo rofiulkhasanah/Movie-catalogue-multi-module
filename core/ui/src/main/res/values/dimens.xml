@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="rating_size">56dp</dimen>
+    <dimen name="rating_stroke">5dp</dimen>
+    <dimen name="rating_text">16sp</dimen>
+</resources>
