@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_empty">Detail film belum tersedia</string>
+    <string name="detail_runtime">%1$d menit</string>
+    <string name="detail_votes">%1$,d penilaian</string>
+    <string name="detail_votes_empty">Belum ada penilaian</string>
+    <string name="detail_overview_empty">Sinopsis belum tersedia</string>
+    <string name="detail_trailer_title">Trailer</string>
+    <string name="detail_trailer_empty">Trailer belum tersedia</string>
+    <string name="detail_trailer_not_embeddable">Trailer ini tidak bisa diputar di dalam aplikasi</string>
+    <string name="detail_open_youtube">Buka di YouTube</string>
+    <string name="detail_youtube_unavailable">Tidak tersedia aplikasi untuk membuka YouTube</string>
+    <string name="detail_reviews_title">Review</string>
+    <string name="detail_reviews_empty">Belum ada review</string>
+    <string name="detail_reviews_all">Lihat semua review</string>
+    <string name="reviews_rating">%1$.1f</string>
+</resources>
